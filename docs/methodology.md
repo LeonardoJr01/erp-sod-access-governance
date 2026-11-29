@@ -34,8 +34,6 @@ The `ANY` wildcard (rule R15) means "any business activity" — every activity o
 
 ## 4. Severity
 
-<!-- TODO (Leo): check whether you agree with each rating. Change it if you don't, and say why. -->
-
 | Severity | Criteria | Expected response |
 |---|---|---|
 | Critical | Money or assets can leave the company directly, or the audit trail can be removed | Remove access within 5 business days. Mitigation only with CFO approval |
