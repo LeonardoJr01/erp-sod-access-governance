@@ -55,8 +55,6 @@ python tools/build_matrix.py --as-of 2026-11-18
 
 ## Results
 
-<!-- TODO (Leo): replace with your own run. Paste the console summary and add a screenshot in evidence/. -->
-
 | Finding | Count | Detail |
 |---|---|---|
 | Open critical violations | 3 | Vendor master + payment approval (R01), remittance + bank reconciliation (R13), ERP support analyst holding a business function (R15) |
@@ -69,15 +67,21 @@ The R15 finding is the one that matters most to me: it is the **ERP support anal
 
 ## Grounded in real ERP operations
 
-<!-- TODO (Leo): write this section yourself, in your own words. 6–10 lines.
-     Describe, WITHOUT naming the company, the ERP product or any real data:
-     - what you did: user creation, access grants and changes, log reading
-     - how a request flowed (who asked, who approved, what you checked)
-     - one or two situations where an SoD rule would have caught something
-       (e.g. access kept after a role change, access granted on manager request
-       with no conflict check)
-     - what you would change in that process now
-     This is the section interviewers will ask about. Keep it true and specific. -->
+Before moving into security, I worked as an ERP analyst, and access administration was part of my
+daily work. I created ERP users, granted their access and maintained it as
+responsibilities changed. I also read ERP logs to investigate access issues
+and user activity.
+
+Before creating a user, I aligned with the client supervisor on who
+would perform each action in the process: who would register, who would
+approve and who would execute. I then configured access to match that
+agreement.
+
+Looking back, that alignment was an informal segregation of duties. The rules
+existed only in conversations with each supervisor, not in a documented model,
+so nothing checked them again when people changed roles or covered for
+colleagues. This project is the structure I would put in its place: rules
+defined once, checked automatically and reviewed on a schedule.
 
 ## Governance
 
@@ -101,8 +105,8 @@ evidence/    screenshots of runs
 
 ## Next step
 
-Map each role to an Active Directory group in my [AD IAM security lab](https://github.com/TODO/ad-iam-security-lab) (e.g. `GRP-ERP-AP-Approver`) and detect SoD conflicts directly from AD group membership.
+Map each role to an Active Directory group in my [AD IAM security lab](https://github.com/LeonardoJr01/ad-iam-security-lab) (e.g. `GRP-ERP-AP-Approver`) and detect SoD conflicts directly from AD group membership.
 
 ## Author
 
-<!-- TODO (Leo): name, one-line profile, LinkedIn -->
+Leonardo Junior. https://www.linkedin.com/in/leonardo-junior-/
