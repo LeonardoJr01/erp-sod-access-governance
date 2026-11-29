@@ -1,0 +1,4 @@
+control_id,rule_id,user_id,control_description,control_owner,frequency,evidence,valid_until
+MC-01,R03,U007,Controller reviews a report of all payments approved by U007 for invoices U007 also posted; exceptions investigated,U009,Monthly,Signed report stored in the finance evidence folder,2027-06-30
+MC-02,R10,U014,Tax manager (external accountant) reviews the tax parameter change log against NF-e issued by U014 in the period,U009,Quarterly,Change log export + reviewer sign-off,2027-03-31
+MC-03,R16,U018,ERP audit log is forwarded to read-only storage outside U018's control; CFO reviews user/profile and audit-setting changes,U001,Monthly,Log export hash + CFO sign-off,2027-06-30

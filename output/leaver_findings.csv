@@ -1,0 +1,3 @@
+﻿"user_id","display_name","termination_date","role_id","finding"
+"U012","Lucas Martins","2026-07-31","ROL-AR-CLERK","Terminated user still holds an active role"
+"U012","Lucas Martins","2026-07-31","ROL-AR-SUPERVISOR","Terminated user still holds an active role"

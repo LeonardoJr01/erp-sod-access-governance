@@ -1,0 +1,19 @@
+role_id,role_name,department,description,privileged
+ROL-PUR-BUYER,Buyer,Purchasing,Creates requisitions and purchase orders,N
+ROL-PUR-MANAGER,Purchasing Manager,Purchasing,Approves purchase orders,N
+ROL-VEN-MDM,Vendor Master Data Steward,Finance,Maintains vendor master data,N
+ROL-WH-CLERK,Warehouse Clerk,Logistics,Posts goods receipts and inventory adjustments,N
+ROL-WH-SUPERVISOR,Warehouse Supervisor,Logistics,Approves inventory write-offs,N
+ROL-AP-CLERK,AP Clerk,Finance,Posts vendor invoices,N
+ROL-AP-APPROVER,AP Approver,Finance,Approves payments and releases payment proposals,N
+ROL-TREASURY,Treasury Analyst,Finance,Executes bank remittances,N
+ROL-FIN-CONTROLLER,Financial Controller,Finance,Bank reconciliation and journal approval,N
+ROL-GL-ACCOUNTANT,GL Accountant,Accounting,Posts manual journal entries,N
+ROL-SALES-REP,Sales Representative,Sales,Creates sales orders,N
+ROL-CREDIT-ANALYST,Credit Analyst,Finance,Maintains customer master and releases credit blocks,N
+ROL-BILLING,Billing Analyst,Finance,Issues and cancels NF-e,N
+ROL-AR-CLERK,AR Clerk,Finance,Posts customer receipts,N
+ROL-AR-SUPERVISOR,AR Supervisor,Finance,Writes off receivables,N
+ROL-TAX-ANALYST,Tax Analyst,Tax,Maintains tax parameters and generates filings,N
+ROL-ERP-SUPPORT,ERP Support Analyst,IT,Executes user provisioning requests,Y
+ROL-ERP-ADMIN,ERP Administrator,IT,Full ERP user and configuration administration,Y

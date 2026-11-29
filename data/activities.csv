@@ -1,0 +1,26 @@
+activity_id,module,activity_name,description,sensitive
+PUR-01,Purchasing,Create purchase requisition,Request goods or services for a cost center,N
+PUR-02,Purchasing,Approve purchase order,Approve POs above the buyer's limit,Y
+PUR-03,Purchasing,Create or change purchase order,Issue POs to vendors (price/quantity/terms),N
+VEN-01,Master Data,Create or change vendor master data,Includes vendor bank account details,Y
+INV-01,Inventory,Post goods receipt,Confirm physical receipt against a PO,N
+INV-02,Inventory,Post inventory adjustment,Adjust stock quantities after counts or losses,Y
+INV-03,Inventory,Approve inventory write-off,Approve write-offs above tolerance,Y
+AP-01,Accounts Payable,Post vendor invoice,Register incoming invoice (NF-e de entrada),N
+AP-02,Accounts Payable,Approve payment,Approve invoices for payment,Y
+AP-03,Accounts Payable,Release payment proposal,Release the payment run for treasury,Y
+TRE-01,Treasury,Execute bank remittance,Generate and send the CNAB remittance file to the bank,Y
+TRE-02,Treasury,Perform bank reconciliation,Match bank statement with ERP postings,N
+SAL-01,Sales,Create or change customer master data,Includes credit limit field,Y
+SAL-02,Sales,Create sales order,Register customer orders,N
+SAL-03,Sales,Approve credit limit override,Release orders blocked by credit check,Y
+BIL-01,Billing,Issue NF-e,Issue outgoing electronic invoices,N
+BIL-02,Billing,Cancel NF-e or issue credit note,Cancel invoices or issue returns/credit notes,Y
+AR-01,Accounts Receivable,Post customer receipt,Apply incoming payments to open items,N
+AR-02,Accounts Receivable,Write off receivable,Write off uncollectible balances,Y
+FIS-01,Tax,Maintain tax parameters,"CFOP, NCM, tax rates and tax rules",Y
+FIS-02,Tax,Generate tax filings,Generate SPED and other statutory filings,N
+GL-01,General Ledger,Post manual journal entry,Manual postings outside subledgers,Y
+GL-02,General Ledger,Approve journal entries and period close,Review manual entries and close the period,Y
+ADM-01,ERP Administration,Create or change ERP users and profile assignments,Joiner/mover/leaver execution in the ERP,Y
+ADM-02,ERP Administration,Change system configuration and audit log settings,Includes enabling/disabling audit trails,Y

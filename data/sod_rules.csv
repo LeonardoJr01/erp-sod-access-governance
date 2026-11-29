@@ -1,0 +1,17 @@
+rule_id,activity_a,activity_b,risk,risk_type,severity,rationale
+R01,VEN-01,AP-02,Fictitious vendor created and paid by the same person,Fraud,Critical,Classic vendor fraud: create a shell vendor then approve its invoices
+R02,VEN-01,TRE-01,Vendor bank details changed and remittance sent by the same person,Fraud,Critical,Allows redirecting legitimate payments to an attacker-controlled account
+R03,AP-01,AP-02,Invoice posted and approved by the same person,Fraud / Error,High,Removes the independent check on invoice validity and amount
+R04,AP-02,TRE-01,Payment approved and executed by the same person,Fraud,Critical,No dual control between approval and money leaving the bank
+R05,PUR-03,PUR-02,Purchase order created and approved by the same person,Fraud,High,Buyer can self-approve inflated or unnecessary purchases
+R06,PUR-02,INV-01,Purchase approved and goods receipt confirmed by the same person,Fraud,High,Enables payment for goods never delivered
+R07,INV-01,AP-01,Goods receipt and invoice posted by the same person,Error / Fraud,Medium,Weakens the three-way match (PO x receipt x invoice)
+R08,INV-02,INV-03,Inventory adjusted and write-off approved by the same person,Concealment,High,Theft can be hidden as an approved loss
+R09,INV-02,BIL-02,Inventory adjusted and invoices cancelled by the same person,Concealment,High,Diverted goods can be hidden by cancelling the sale and adjusting stock
+R10,FIS-01,BIL-01,Tax parameters changed and invoices issued by the same person,Fraud / Error,High,Tax can be manipulated on specific invoices (Brazil-specific risk)
+R11,SAL-02,SAL-03,Sales order created and credit block released by the same person,Fraud,High,Sales rep can bypass credit policy to hit targets
+R12,AR-01,AR-02,Receipts posted and receivables written off by the same person,Fraud,High,Enables lapping: steal a receipt and write off the balance
+R13,TRE-01,TRE-02,Remittance executed and bank reconciliation performed by the same person,Concealment,Critical,The person who moves money also hides the discrepancy
+R14,GL-01,GL-02,Journal entry posted and approved by the same person,Fraud / Error,High,Manual entries can bypass all subledger controls
+R15,ADM-01,ANY,ERP user administrator also holds a business function,Privilege abuse,Critical,Administrator can grant themselves any conflicting access
+R16,ADM-01,ADM-02,User administration and audit log settings held by the same person,Concealment,Critical,Access can be granted and the trail disabled by the same person

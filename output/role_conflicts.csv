@@ -1,0 +1,2 @@
+﻿"role_id","rule_id","severity","activity_a","activity_b","risk"
+"ROL-ERP-ADMIN","R16","Critical","ADM-01","ADM-02","User administration and audit log settings held by the same person"
