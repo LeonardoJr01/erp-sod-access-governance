@@ -28,4 +28,8 @@ Source of truth: [`data/mitigating_controls.csv`](../data/mitigating_controls.cs
 
 R16 is a role design flaw: the ERP administrator role can change users and disable the audit trail. The real fix is to split the role. Until that happens, the compensating control moves the evidence (logs) out of the administrator's reach, which is the only way a review of that person's actions can be trusted.
 
-<!-- TODO (Leo): in your real experience, who reviewed what the ERP support/admin team did? Add 2–3 lines if it fits. -->
+In my ERP experience, the leaders of each client company validated the access
+changes the support team made, and every change was recorded in a ticket with
+its full details. That ticket trail was the evidence. Its limit is that the
+validation came from the same leader who requested the change, so it confirmed
+the request was fulfilled, not that the resulting access was safe.
